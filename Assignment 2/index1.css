@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    color: #333;
+}
+header{
+    background-color: #c97908;
+    padding: 20px;
+    text-align: center;
+}
+.menu{
+    
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 200px));
+    gap: 2px;
+    justify-items: center;
+    justify-content: center;
+    
+}
+.menu article{
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 200px;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.menu article img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.menu article h3{
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+.menu-nav{
+    margin: 20px 0;
+    text-align: center;
+    background-color: #e1a466;
+    padding: 10px;
+    margin: 0px;
+    color: #fff;
+}
+header h1{
+    font-size: 2em;
+    color: #fff;
+}
+header p{
+    font-size: 1em;
+    color: #fff;
+}
+.menu-nav a{
+    margin: 0 10px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+.menu-container{
+    padding: 20px;
+    text-align: center;
+    
+}
+.menu-container h2{
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #e35e0c;
+}
+footer{
+    background-color: #c97908;
+    padding: 10px;
+    text-align: center;
+    color: #fff;
+}
